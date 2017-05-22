@@ -9,6 +9,7 @@ How to make this website easy to use with powerful and complex algorithmic behin
 ## Solution:
 Ask the school for solution for the API, and meanwhile, the courseoff website can get all information about the courses. So, I believe this is doable. Meanwhile, language problem can be solved in the future. As for the user interface, I can ask some students who study arts and designs to help me with that.
 ## Potential Domain and users:
-Students, professors and school are all potential users. Because this website can increase their working efficiency, and save huge amount of time.
+As for the domains, it can contains require courses, added courses, friends' schedules (if they wants to public their schedules) and also report wanted courses lists to the schools. As for the school sides, they can see the status or students registrations and their mosts wanted courses.
+As for the uses, students, professors and school are all potential users. Because this website can increase their working efficiency, and save huge amount of time.
 ## Other feature：
 Students can share their schedules with their friends. And meanwhile, they can pick up them require classes with their preferred schedule and timetable. Meanwhile, saving a lot of time for preparing final exams, presentations, projects and papers.Schools can know what courses needs to add and what courses need to change. Meanwhile, they can also use this website to arrange time for final exam to avoid as much final exam conflicts as possible. 
