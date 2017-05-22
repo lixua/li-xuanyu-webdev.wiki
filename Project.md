@@ -1,5 +1,5 @@
 # Project description
-## Main Idea:
+
 ## Course Management Website:
       When each semester coming, students are trying to pick up their courses without conflicts and also at preferred time at the day. For example, I don’t like the courses start at 8:00 am. But sometime, it is really hard for student to management and schedule all of those require classes in several minutes. I am trying to write this website, which allow students to see what kinds of courses they are required to take. After that, they pick up the courses they want to have this semester, and the website will give several plans for these courses with different sections and different plans. And students can just pick one of these plans in order to save time. At each end of each semester, students have lots of final projects, final exams, papers need to do. Meanwhile, spending lots of time for picking courses is not a good idea.
 At the same time, if so many students try to pick on classes, but there are so many conflictions happen, this website will also send the status to the school. In order to let the school knows how many students want to have this course but they cannot. Therefore, school can change its schedule or add one more section to help these students out.
